@@ -1,5 +1,5 @@
 // Caches the whole app on first visit so it works fully offline afterwards.
-const CACHE = 'wodclock-v5';
+const CACHE = 'wodclock-v6';
 const FILES = ['./', './index.html', './manifest.json', './icon-180.png', './icon-512.png'];
 
 self.addEventListener('install', e => {
